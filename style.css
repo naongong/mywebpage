@@ -1,0 +1,342 @@
+
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Noto Sans KR', sans-serif;
+    background: linear-gradient(180deg, #f5f5dc 0%, #e7d7c1 100%);
+    color: #4e342e;
+    line-height: 1.8;
+    min-height: 100vh;
+}
+
+/* 2. 공통 헤더 및 네비게이션 */
+header {
+    background-color: #8d6e63;
+    padding: 25px 0;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+nav a {
+    color: #f5f5dc;
+    text-decoration: none;
+    font-size: 0.95rem;
+    font-weight: 500;
+    transition: all 0.3s ease;
+}
+
+nav a:hover {
+    color: #ffffff;
+    text-shadow: 0 0 8px rgba(255,255,255,0.5);
+    transform: translateY(-2px);
+}
+
+footer {
+    text-align: center;
+    padding: 40px 0;
+    font-size: 0.9rem;
+    color: #8d6e63;
+}
+
+/* 3. 인덱스(홈) 페이지 전용 */
+.home-intro {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+.profile-image-container.small {
+    width: 130px;
+    height: 130px;
+    margin: 0 auto 30px;
+    border-radius: 50% !important;
+    overflow: hidden;
+    border: 5px solid #fff;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff;
+}
+
+.main-photo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 50%;
+}
+
+.index-music {
+    display: block;        /* inline-block을 block으로 변경 */
+    margin: 40px auto;     /* 위아래 40px, 좌우 auto로 중앙 정렬 */
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.5);
+    border-radius: 50px;
+    max-width: 350px;      /* 플레이어 크기에 맞게 너비 제한 */
+    text-align: center;    /* 안쪽 텍스트와 오디오 중앙 정렬 */
+    border: 1px solid #d7ccc8;
+}
+
+.index-music p {
+    font-size: 0.85rem;
+    color: #5d4037;
+    margin-bottom: 12px;
+    font-weight: bold;
+}
+
+#indexAudio {
+    width: 250px;
+    height: 30px;
+}
+
+/* 4. 프로필 페이지 전용 */
+body.profile-page {
+    /* 사진 위에 어두운 막을 살짝 씌워서 프로필 카드가 더 돋보이게 함 */
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                url('images/brown.jpeg') no-repeat center center fixed;
+    background-size: cover;
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+}
+
+.profile-container {
+    padding: 60px 20px;
+    max-width: 550px;
+    margin: auto; /* 화면 중앙에 위치 */
+    text-align: center;
+}
+
+.profile-card {
+    background: rgba(255, 255, 255, 0.95); /* 사진이 살짝 비치도록 아주 미세하게 투명하게 */
+    border-radius: 30px;
+    padding: 40px 30px;
+    box-shadow: 0 20px 50px rgba(0, 0, 0, 0.3);
+    border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.profile-image-container {
+    width: 180px;
+    height: 180px;
+    margin: 0 auto 25px;
+    border-radius: 50%;
+    padding: 10px;
+    background: linear-gradient(135deg, #8d6e63, #d7ccc8);
+}
+
+.profile-img {
+    width: 100%;
+    height: 100%;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #fff;
+    display: block;
+}
+
+.profile-card h2 {
+    font-size: 1.8rem;
+    color: #3e2723;
+    margin: 10px 0 5px 0;
+}
+
+.profile-birth {
+    color: #a1887f;
+    font-size: 1rem;
+    margin-bottom: 10px;
+}
+
+.profile-job {
+    display: inline-block;
+    color: #8d6e63;
+    font-size: 0.9rem;
+    font-weight: bold;
+    margin-bottom: 25px;
+    padding: 5px 15px;
+    background-color: #fdfaf6;
+    border-radius: 20px;
+    border: 1px solid #efebe9;
+}
+
+.profile-music {
+    margin-top: 25px;
+    padding: 15px;
+    background-color: rgba(253, 250, 246, 0.8);
+    border-radius: 20px;
+    border: 1px solid #efebe9;
+}
+
+/* 5. 버킷리스트 페이지 전용 */
+body.bucket-page {
+    background: linear-gradient(rgba(0, 0, 0, 0.4), rgba(0, 0, 0, 0.4)), 
+                url('images/bucket.jpg') no-repeat center center fixed;
+    background-size: cover;
+}
+
+.bucket-section {
+    max-width: 550px;
+    margin: 60px auto;
+    padding: 40px;
+    background: rgba(255, 255, 255, 0.9);
+    border-radius: 15px;
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
+    border-left: 8px solid #5d4037;
+}
+
+.bucket-list {
+    list-style: none;
+    margin-top: 30px;
+}
+
+.bucket-list li {
+    padding: 18px 0;
+    border-bottom: 1px solid #efebe9;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.bucket-list input[type="checkbox"] {
+    width: 22px;
+    height: 22px;
+    accent-color: #8d6e63;
+}
+
+.bucket-list li.done {
+    color: #a1887f;
+    text-decoration: line-through;
+    opacity: 0.6;
+}
+
+.bucket-music {
+    margin: 30px auto;
+    max-width: 550px;
+    padding: 20px;
+    background: rgba(255, 255, 255, 0.85);
+    border-radius: 15px;
+    text-align: center;
+}
+
+/* 6. 갤러리 페이지 전용 */
+
+.gallery-section {
+    padding: 80px 20px 20px 20px;
+    text-align: center;
+}
+
+.gallery-section h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+}
+
+.gallery-desc {
+    display: block;
+    font-size: 1.1rem;
+    color: #766660;
+    margin-bottom: 40px;
+}
+body.gallery-page {
+    background-color: #3e2723;
+    color: #5b3a2e;
+}
+
+body.gallery-page .gallery-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 30px;
+    max-width: 700px;
+    margin: 60px auto;
+}
+
+body.gallery-page .gallery-item {
+    position: relative;
+    background: #4e342e;
+    padding: 12px;
+    border-radius: 8px;
+    aspect-ratio: 1 / 1;
+    overflow: hidden;
+}
+
+body.gallery-page .gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+body.gallery-page .overlay {
+    position: absolute;
+    top: 0; left: 0;
+    width: 100%; height: 100%;
+    background: rgba(27, 0, 0, 0.7);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    opacity: 0;
+    transition: 0.4s;
+}
+
+body.gallery-page .gallery-item:hover .overlay { opacity: 1; }
+body.gallery-page .gallery-item:hover img { transform: scale(1.1); }
+
+/* 7. 최애 음식 페이지 전용 (Favorite) */
+.favorite-page main {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* 카드가 메뉴와 닿지 않도록 상단 여백 확보 */
+    min-height: calc(100vh - 160px); 
+    padding: 20px 0;
+}
+
+.food-card {
+    background: #ffffff;
+    /* 카드 너비를 450px에서 380px로 줄여서 더 아담하게 만듭니다 */
+    max-width: 380px; 
+    width: 100%;
+    padding: 25px; /* 안쪽 여백도 살짝 줄임 */
+    border-radius: 25px;
+    box-shadow: 0 10px 30px rgba(78, 52, 46, 0.1);
+    text-align: center;
+    border: 1px solid #efebe9;
+    /* 카드가 너무 위로 붙지 않게 위쪽 여백 추가 */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+
+.food-image-container {
+    overflow: hidden;
+    border-radius: 15px;
+    margin-bottom: 15px;
+    height: 220px; /* 사진 높이를 고정해서 카드가 길어지는 걸 방지 */
+}
+
+.food-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* 사진이 줄어든 박스에 꽉 차게 */
+    transition: transform 0.5s ease;
+}
+
+.food-desc {
+    font-size: 0.9rem; /* 글자 크기도 살짝 조절 */
+    text-align: left;
+    word-break: keep-all;
+    margin-bottom: 15px;
+    line-height: 1.5;
+}
+
+.music-player {
+    background: #fdf5e6;
+    padding: 12px;
+    border-radius: 12px;
+}

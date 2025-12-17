@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Gallery - 김나영</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <body class="gallery-page">
+
+
+    <header>
+        <h1>My Portfolio</h1>
+        <nav>
+            <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="profile.html">Profile</a></li>
+                <li><a href="bucket.html">Bucket</a></li>
+                <li><a href="gallery.html">Gallery</a></li>
+                <li><a href="favorite.html">Favorite</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="content">
+        <section class="gallery-section">
+            <div class="gallery-header">
+                <h2>My Gallery</h2>
+                <div class="divider"></div>
+                <p class="gallery-desc">제가 놀러 다니며 찍은 사진들입니다.</p>
+            </div>
+            
+            <div class="gallery-grid">
+                <div class="gallery-item">
+                    <img src="images/gang.jpg" alt="강원도 강릉">
+                    <div class="overlay"><p>강원도 강릉</p></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/turtle.jpg" alt="인천 거북섬">
+                    <div class="overlay"><p>인천 거북섬</p></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/hosoo.jpg" alt="석촌 호수공원">
+                    <div class="overlay"><p>석촌 호수공원</p></div>
+                </div>
+                <div class="gallery-item">
+                    <img src="images/incheon.jpg" alt="인천 월미도">
+                    <div class="overlay"><p>인천 월미도</p></div>
+                </div>
+            </div>
+
+            <div class="gallery-music">
+                <p>🎵 (화면 클릭 시 재생)</p>
+                <audio id="galleryAudio" loop controls>
+                    <source src="gallery_bgm.mp3" type="audio/mpeg">
+                </audio>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 김나영. All rights reserved.</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
